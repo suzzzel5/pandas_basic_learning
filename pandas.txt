@@ -1,0 +1,12 @@
+pandas is a python libaray used for data manipulation and analysis.
+
+pandas library introduces two new data structes to python - " Series and DataFrame "
+
+Series is 1column
+|
+A pandas Sereis is a one dimensional labeled array like object 
+
+
+
+DataFrame is more than 1 column
+
