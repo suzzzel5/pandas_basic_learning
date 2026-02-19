@@ -1,0 +1,11 @@
+Customer_ID,Name,Age,Gender,City,Items_Purchased,Total_Spend,Purchase_Date,Payment_Method
+C001, Anish,23,Male,Kathmandu,5,1200,2024-01-05,Credit Card
+C002,Riya,twenty,Female,Pokhara,3,850,2024-01-07,Cash
+C003,Suman,35,Male,Lalitpur,2,-500,2024-01-10,Debit Card
+C004,Pratiksha,29,Female,Kathmandu,4,1500,2024-01-12,Credit Card
+C005,Sujal,22,Male,Bhaktapur,,900,2024-01-15,Cash
+C006,Riya,27,Female,Pokhara,3,850,2024-01-07,Cash
+C007,Kiran,31,Male,Kathmandu,6,2000,2024-01-18,
+C008, Alisha ,26,Female,Lalitpur,2,1100,2024-01-20,Debit Card
+C009,Ram,45,Male,Butwal,1,300,2024-01-22,Cash
+C010,Sita,29,Female,Kathmandu,4,1500,2024-01-12,Credit Card
