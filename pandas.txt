@@ -10,3 +10,6 @@ A pandas Sereis is a one dimensional labeled array like object
 
 DataFrame is more than 1 column
 
+
+iloc -> indexing row (column name tha hunda) (start is iexclusive and end is exclusive)
+loc -> column access label based (you use custome label) (start and end exclusive ) 
